@@ -1,8 +1,5 @@
-merge_queue:
-  max_parallel_checks: 2
 queue_rules:
   - name: db177lane
-    batch_size: 2
     queue_conditions:
       - base = trunk
       - label = db177-entry
