@@ -1,0 +1,7 @@
+queue_rules:
+  - name: db177lane
+    queue_conditions:
+      - base = trunk
+      - label = db177-entry
+    merge_conditions:
+      - check-success = db177-gate
